@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Clima • OpenWeather</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="container">
+    <h1>Clima en tu ciudad</h1>
+    <p>Consulta el clima actual y el pronóstico (OpenWeatherMap)</p>
+  </header>
+
+  <main class="container">
+    <form id="city-form" class="card">
+      <label for="city-input">Escribe una ciudad:</label>
+      <div class="row">
+        <input id="city-input" type="text" placeholder="Ej. Ciudad de México" required />
+        <button id="search-btn" type="submit">Buscar</button>
+      </div>
+      <small class="hint">Ejemplos: "Guadalajara", "Monterrey", "Mexico"</small>
+    </form>
+
+    <section id="status" class="status" aria-live="polite"></section>
+
+    <section id="current" class="card">
+      <h2>Clima actual</h2>
+      <div id="current-content" class="grid"></div>
+    </section>
+
+    <section id="forecast" class="card">
+      <h2>Pronóstico (5 días)</h2>
+      <div id="forecast-content" class="forecast-grid"></div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <p>Datos por <a href="https://openweathermap.org/api" target="_blank" rel="noopener">OpenWeatherMap</a></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
